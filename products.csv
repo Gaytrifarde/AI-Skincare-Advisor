@@ -1,0 +1,23 @@
+name,category,skin_type,concerns,key_ingredient,price_inr
+Himalaya Neem Face Wash,cleanser,oily;combination,acne;oiliness,neem,170
+Simple Kind to Skin Refreshing Face Wash,cleanser,normal;dry;sensitive;combination,sensitivity;dryness,glycerin,250
+Minimalist 2% Salicylic Acid Cleanser,cleanser,oily;combination,acne;pores;oiliness,salicylic acid,299
+Cetaphil Gentle Skin Cleanser,cleanser,dry;sensitive;normal;combination,dryness;sensitivity,glycerin,350
+Cetaphil Oily Skin Cleanser,cleanser,oily;combination,oiliness;pores;acne,niacinamide,400
+Minimalist 10% Niacinamide Serum,serum,oily;combination;normal;sensitive,oiliness;pores;acne;dark_spots,niacinamide,599
+Minimalist 2% Salicylic Acid Serum,serum,oily;combination,acne;pores,salicylic acid,599
+Minimalist 10% Vitamin C Serum,serum,normal;dry;combination,pigmentation;dullness;dark_spots,vitamin C,699
+The Derma Co 2% Kojic Acid Serum,serum,normal;oily;combination;dry,pigmentation;dark_spots,kojic acid,599
+Minimalist Hyaluronic Acid 2% + B5 Serum,serum,dry;normal;sensitive;combination;oily,dryness;dullness;sensitivity,hyaluronic acid,599
+Minimalist 0.3% Retinol Serum,serum,normal;oily;combination,aging;acne;dullness,retinol,599
+Nivea Soft Light Moisturiser,moisturizer,dry;normal,dryness,glycerin,180
+Pond's Super Light Gel,moisturizer,oily;combination;normal,oiliness;dryness,hyaluronic acid,250
+Simple Hydrating Light Moisturiser,moisturizer,normal;dry;sensitive;combination,dryness;sensitivity,glycerin,399
+Cetaphil Moisturising Lotion,moisturizer,dry;sensitive;normal,dryness;sensitivity,glycerin,500
+Neutrogena Hydro Boost Water Gel,moisturizer,oily;combination;normal,dryness;oiliness,hyaluronic acid,900
+CeraVe Moisturising Cream,moisturizer,dry;sensitive;normal,dryness;sensitivity,ceramides,1000
+Minimalist SPF 50 Light Fluid Sunscreen,sunscreen,oily;combination;normal;dry;sensitive,pigmentation;dark_spots;aging,zinc oxide,399
+Aqualogica Glow+ Dewy Sunscreen SPF 50,sunscreen,normal;dry;combination,dullness;dryness,vitamin C,399
+Re'equil Ultra Matte Gel SPF 50,sunscreen,oily;combination,oiliness;acne,zinc oxide,600
+Neutrogena Ultra Sheer SPF 50,sunscreen,oily;combination;normal,oiliness,avobenzone,600
+Cetaphil Sun SPF 50+ Light Gel,sunscreen,sensitive;dry;normal,sensitivity;dryness,mineral filters,900
